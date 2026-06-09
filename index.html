@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urna Eletrônica</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div classe="urna">
+
+        <div class="display">
+        <input 
+        type="text" 
+        id="numInput" 
+        class="nu-dig"
+        placeholder="--"
+        maxlength="2"
+        readonly>    
+           <div
+              id="candidatoInfo">
+               <img src="" alt="foto do candidato">
+               <p>digite o número</p>
+           </div>
+        </div>
+
+        <divclass="painel-btn">
+             <div calss="buttons">
+                <button class="btn" onclick="addNumber(1)">1</button>
+                <button class="btn" onclick="addNumber(2)">2</button>
+                <button class="btn" onclick="addNumber(3)">3</button>
+
+                <button class="btn" onclick="addNumber(4)">4</button>
+                <button class="btn" onclick="addNumber(5)">5</button>
+                <button class="btn" onclick="addNumber(6)">6</button>
+
+                <button class="btn" onclick="addNumber(7)">7</button>
+                <button class="btn" onclick="addNumber(8)">8</button>
+                <button class="btn" onclick="addNumber(9)">9</button>
+
+                <div></div>
+                <button class="btn" onclick="addNumber(0)">0</button>
+                <div></div>
+             </div>
+
+              <div class="btn-acoes"></div>
+                  <button class="btn-acao branco" onclick="votoBranco()">BR</button>
+                  <button class="btn-acao corrige" onclick="corrige()">corrige</button>
+                  <button class="btn-acao confirma" onclick="confirma()">confirma</button>
+
+             </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
